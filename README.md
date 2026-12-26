@@ -207,4 +207,4 @@ Chrome 111+, Firefox 113+, Safari 16.2+
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)
