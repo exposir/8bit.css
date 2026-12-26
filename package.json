@@ -28,7 +28,7 @@
     "retro",
     "nes"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@storybook/addon-essentials": "^8.0.0",
     "@storybook/html": "^8.0.0",

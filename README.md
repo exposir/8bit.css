@@ -1,5 +1,7 @@
 # 8bit.css
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 8-bit pixel style CSS framework. A modern rewrite of [NES.css](https://github.com/nostalgic-css/NES.css) with a fully updated tech stack.
 
 ## Features
